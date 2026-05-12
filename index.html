@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Defenders: Space Siege</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===== Start Screen ===== -->
+  <div id="start-screen" class="screen">
+    <h1>Cyber Defenders: Space Siege</h1>
+    <button id="start-btn">Start Game</button>
+    <button id="instructions-btn">Instructions</button>
+    <button id="leaderboard-btn">Leaderboard</button>
+  </div>
+  <!-- ===== Instructions Screen ===== -->
+  <div id="instructions-screen" class="screen hidden">
+    <h2>How to Play</h2>
+    <p>Use ← and → to move. Press Space to shoot. Defend Earth from alien waves!</p>
+    <button class="back-btn">Back</button>
+  </div>
+  <!-- ===== Leaderboard Screen ===== -->
+  <div id="leaderboard-screen" class="screen hidden">
+    <h2>Leaderboard</h2>
+    <ul id="leaderboard-list"></ul>
+    <button class="back-btn">Back</button>
+  </div>
+  <!-- ===== Game Over Screen ===== -->
+  <div id="game-over-screen" class="screen hidden">
+    <h2>Game Over</h2>
+    <p id="final-score"></p>
+    <form id="score-form">
+      <input id="player-name" placeholder="Enter your name" maxlength="15" required />
+      <button type="submit">Submit Score</button>
+    </form>
+    <button id="restart-btn">Play Again</button>
+  </div>
+  <!-- ===== Game Canvas ===== -->
+  <canvas id="gameCanvas" width="800" height="600" class="hidden"></canvas>
+  <script src="js/script.js"></script>
+</body>
+</html>
