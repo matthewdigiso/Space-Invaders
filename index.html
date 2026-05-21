@@ -7,9 +7,11 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+
   <!-- ===== Start Screen ===== -->
   <div id="start-screen" class="screen">
     <h1>Cyber Defenders: Space Siege</h1>
+    <p class="subtitle">Select Start to defend Earth from the alien armada. Use P to pause and resume at any time.</p>
     <button id="start-btn">Start Game</button>
     <button id="instructions-btn">Instructions</button>
     <button id="leaderboard-btn">Leaderboard</button>
@@ -35,6 +37,13 @@
       <button type="submit">Submit Score</button>
     </form>
     <button id="restart-btn">Play Again</button>
+  </div>
+  <!-- ===== Game HUD ===== -->
+  <div id="game-hud" class="hidden">
+    <span id="hud-score">Score: 0</span>
+    <span id="hud-lives">Lives: 3</span>
+    <span id="hud-level">Level: 1</span>
+    <span id="hud-pause">Press P to Pause</span>
   </div>
   <!-- ===== Game Canvas ===== -->
   <canvas id="gameCanvas" width="800" height="600" class="hidden"></canvas>

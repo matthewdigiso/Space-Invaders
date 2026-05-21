@@ -1,34 +1,49 @@
 body {
+  position: relative;
   margin: 0;
+  min-height: 100vh;
   background: radial-gradient(circle at center, #0f0f2b, #040418);
   color: #00ffcc;
   font-family: "Orbitron", sans-serif;
   text-align: center;
-  height: 100vh;
   overflow: hidden;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(255,255,255,0.12) 1px, transparent 1px), radial-gradient(circle, rgba(0,255,204,0.08) 1px, transparent 1px);
+  background-size: 50px 50px, 100px 100px;
+  opacity: 0.65;
+  pointer-events: none;
 }
 
 canvas {
   display: block;
   margin: 0 auto;
-  background: black;
+  background: #02020d;
   border: 2px solid #0ff;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
 }
 
 button {
   margin: 10px;
-  padding: 10px 20px;
+  padding: 12px 24px;
   background: #00ffcc;
-  color: black;
+  color: #020418;
   font-weight: bold;
   border: none;
   cursor: pointer;
-  border-radius: 4px;
+  border-radius: 6px;
   font-size: 1rem;
-  transition: background 0.3s;
+  transition: background 0.2s, transform 0.2s;
 }
 button:hover {
   background: #0ff;
+}
+button:active {
+  transform: translateY(1px);
 }
 
 .hidden {
@@ -50,6 +65,35 @@ button:hover {
 h1, h2 {
   color: #00ffcc;
   text-shadow: 0 0 10px #0ff;
+}
+
+.subtitle {
+  color: #aaffff;
+  margin: 12px auto 24px;
+  max-width: 320px;
+  font-size: 1rem;
+}
+
+#game-hud {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  color: #fff;
+  font-size: 0.95rem;
+  background: rgba(0, 0, 12, 0.8);
+  padding: 10px 16px;
+  border: 1px solid #0ff;
+  border-radius: 10px;
+  z-index: 10;
+}
+
+#game-hud span {
+  white-space: nowrap;
 }
 
 #leaderboard-list {
